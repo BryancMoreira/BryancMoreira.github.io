@@ -101,14 +101,23 @@ h1 {
   font-size: 0.95rem;
 }
 
-.bio {
-  margin-top: 14px;
-  padding: 0 24px;
+/* Frase de efeito: itálica, com fios verdes acima e abaixo */
+.frase {
+  margin: 18px 32px 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--borda);
+  border-bottom: 1px solid var(--borda);
+}
+
+.frase p {
+  font-size: 1.1rem;
+  font-style: italic;
   line-height: 1.5;
+  color: var(--texto);
 }
 
 .local {
-  margin-top: 6px;
+  margin-top: 12px;
   font-size: 0.85rem;
   color: var(--texto-suave);
 }

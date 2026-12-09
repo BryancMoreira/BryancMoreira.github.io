@@ -116,12 +116,6 @@ h1 {
   color: var(--texto);
 }
 
-.local {
-  margin-top: 12px;
-  font-size: 0.85rem;
-  color: var(--texto-suave);
-}
-
 /* ===== Lista de botões ===== */
 .links {
   width: 100%;

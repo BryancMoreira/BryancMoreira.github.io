@@ -9,3 +9,6 @@ desktop.ini
 
 # Variáveis de ambiente (não usadas hoje, mas por segurança)
 .env
+
+# Prints gerados pelo Impeccable
+.impeccable/

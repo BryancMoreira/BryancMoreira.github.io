@@ -336,7 +336,8 @@ footer {
   .links a:nth-child(4) { animation-delay: 0.75s; }
   .links a:nth-child(5) { animation-delay: 0.8s; }
   .links a:nth-child(6) { animation-delay: 0.85s; }
-  footer { animation-delay: 0.95s; }
+  .links a:nth-child(7) { animation-delay: 0.9s; }
+  footer { animation-delay: 1s; }
 }
 
 @keyframes abrir-banner {
